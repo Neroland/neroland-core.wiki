@@ -21,15 +21,17 @@ Built for **Minecraft 26.1.2 and 26.2** on **NeoForge, Forge, and Fabric**.
 
 - [Materials](Materials.md) — Nero Alloy, Starsteel, Void Crystal, Plasma Glass and their forms.
 - [Recipes](Recipes.md) — the compaction recipes Core ships.
-- [Machines, Power & Upgrades](Machines-Power-and-Upgrades.md) — the Nero energy + machine framework.
+- [Machines, Power & Upgrades](Machines-Power-and-Upgrades.md) — the Nero Flux + machine framework.
 - [Side Configuration](Side-Config.md) — the per-face input/output/power/disabled control every machine shares.
 - Storage blocks — passive endpoints Core ships: [Battery](Battery.md), [Fluid Tank](Fluid-Tank.md),
   [Gas Tank](Gas-Tank.md), [Item Store](Item-Store.md), [Trash Can](Trash-Can.md), and the [Creative Source Blocks](Creative-Source-Blocks.md).
 - [Progression Gates](Progression-Gates.md) — the shared milestone system.
 - [Meteor Material Registry](Meteor-Material-Registry.md) — the shared list of grindable random-output materials.
 - [Economy & Reputation](Economy-and-Reputation.md) — currency and faction-standing contracts.
+- [Item Highlights](Item-Highlights.md) — the coloured slot borders that mark Nero items in inventories.
 - [Configuration](Configuration.md) — the config file and reload command.
 - [Tags & Datapacks](Tags-and-Datapacks.md) — `c:`/`neroland:` tags and pack retuning.
+- [Decor Contracts](Decor-Contracts.md) — palette export, dashboard surfaces, and `neroland:decor/*` tags.
 - [Privacy & Data](Privacy-and-Data.md) — POPIA/GDPR, erasure, and retention.
 
 ## For developers
