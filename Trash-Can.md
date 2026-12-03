@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/trash-can/>
+
 # Trash Can
 
 A bottomless void sink for unwanted resources. The Trash Can is one of the storage blocks

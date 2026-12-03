@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/space-tags-and-entities/>
+
 # Space Tags & Entity Registration
 
 Two APIs added in **Core 1.10.0** for the mods that put creatures and content on other

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/decor-contracts/>
+
 # Decor Contracts
 
 Shared, **cosmetic-only** contracts Core exposes for the ecosystem's decorative layer

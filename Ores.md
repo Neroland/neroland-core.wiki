@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/ores/>
+
 # Ores
 
 Since `1.25.0` every Nero ore, and the raw material it drops, is a Neroland Core block or item. They

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/fluid-tank/>
+
 # Fluid Tank
 
 A passive single-fluid store. The Fluid Tank is one of the four storage blocks Neroland Core

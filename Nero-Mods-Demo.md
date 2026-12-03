@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/nero-mods-demo/>
+
 # Nero Mods Demo
 
 The **Nero Mods Demo** builds a ready-made creative showroom of the Nero mods you have installed, so you can

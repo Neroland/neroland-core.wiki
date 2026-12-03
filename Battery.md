@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/battery/>
+
 # Battery
 
 A passive **Nero Flux (NF)** store that buffers your power grid. The Battery is one of the

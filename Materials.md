@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/materials/>
+
 # Materials
 
 Neroland Core ships four backbone materials for the Neroland ecosystem. Core

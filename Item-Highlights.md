@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/item-highlights/>
+
 # Item Highlights
 
 Core draws a **subtle coloured border** inside inventory slots that hold Nero

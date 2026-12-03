@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/machines-power-and-upgrades/>
+
 # Machines, Power, and Upgrades
 
 Neroland Core provides a **machine framework** that other Neroland mods build

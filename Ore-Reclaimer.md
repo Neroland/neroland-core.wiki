@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/ore-reclaimer/>
+
 # Ore Reclaimer
 
 An unpowered block that slowly turns a Nero ore or raw material into a vanilla one. It is meant for packs

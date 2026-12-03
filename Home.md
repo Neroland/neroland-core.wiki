@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/>
+
 # Neroland Core Wiki
 
 Player- and contributor-facing documentation for **Neroland Core**, the foundation

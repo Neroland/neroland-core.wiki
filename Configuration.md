@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/configuration/>
+
 # Configuration
 
 Neroland Core provides one config service so every Neroland mod registers its

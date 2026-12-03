@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/getting-started/>
+
 # Getting Started
 
 **Neroland Core** is the foundation library for the Neroland sci-fi mod ecosystem. It is built for

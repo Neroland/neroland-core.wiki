@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/economy-and-reputation/>
+
 # Economy and Reputation
 
 Neroland Core defines the **contracts** for currency and reputation but stores

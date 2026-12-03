@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/trophies/>
+
 # Trophies
 
 Since **Core 1.20.0**, trophies are a shared, data-driven registry in Core. Any mod or datapack can

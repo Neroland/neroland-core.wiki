@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/for-developers/>
+
 # For Developers
 
 This page is the contributor- and integrator-facing entry point. The deep API reference lives in the

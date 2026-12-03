@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/item-store/>
+
 # Item Store
 
 A 27-slot container built for pipe automation. The Item Store is one of the four storage

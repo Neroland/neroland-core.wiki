@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/privacy-and-data/>
+
 # Privacy and Data
 
 Neroland Core owns the data-protection contract for the whole ecosystem, built

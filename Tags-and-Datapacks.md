@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/tags-and-datapacks/>
+
 # Tags and Datapacks
 
 Neroland Core exposes its [materials](Materials.md) through tags and keeps every

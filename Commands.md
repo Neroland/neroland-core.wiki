@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/commands/>
+
 # Commands
 
 Every Neroland Core command lives under the `/neroland` root. Commands that change server state or

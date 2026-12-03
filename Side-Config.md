@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroland-core/side-config/>
+
 # Side Configuration
 
 Every machine built on Neroland Core shares one way to control how each of its six
